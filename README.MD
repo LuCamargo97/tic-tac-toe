@@ -30,6 +30,7 @@ A classic Tic Tac Toe web application built with **Ruby** and the **Sinatra** mi
 
 ### 📂 Project Structure
 
+```text
 .
 ├── app.rb
 ├── Gemfile
