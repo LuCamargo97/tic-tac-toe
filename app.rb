@@ -8,7 +8,6 @@ SESSION_SECRET = '33ad1c97fd678d67f6ae8dc3d0817e3c1618d0b45091ceb0091bcba034fc90
 # rubocop:enable Layout/LineLength
 
 loader = Zeitwerk::Loader.new
-loader.push_dir("#{__dir__}/models")
 loader.push_dir("#{__dir__}/lib")
 loader.setup
 
