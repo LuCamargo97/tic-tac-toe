@@ -43,6 +43,7 @@ A classic Tic Tac Toe web application built with **Ruby** and the **Sinatra** mi
 ├── README.md
 └── views/
     └── index.erb
+```
 
 ### 👣 Steps
 1. **Clone the repository:**
