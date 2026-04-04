@@ -28,7 +28,22 @@ A classic Tic Tac Toe web application built with **Ruby** and the **Sinatra** mi
 * Ruby installed (via `rbenv` or `rvm`)
 * Bundler installed (`gem install bundler`)
 
-### Steps
+### 📂 Project Structure
+
+.
+├── app.rb
+├── Gemfile
+├── Gemfile.lock
+├── img/
+│   └── screenshot.png
+├── lib/
+│   ├── board.rb
+│   └── game.rb
+├── README.md
+└── views/
+    └── index.erb
+
+### 👣 Steps
 1. **Clone the repository:**
 2. **Install dependencies using bundle install**
 3. **Start the server: ruby app.rb**

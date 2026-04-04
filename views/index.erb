@@ -7,7 +7,7 @@
     </div>
   <% elsif @result == "draw" %>
     <div class="status-msg draw">
-      <h2>👵 It's a Draw!</h2>
+      <h2>It's a Draw!</h2>
     </div>
   <% else %>
     <div class="status-bar">
@@ -16,12 +16,11 @@
   <% end %>
 
   <div class="board">
-    <% @grid.each_with_index do |row, r_idx| %>
-      <% row.each_with_index do |cell, c_idx| %>
+    <% @grid.each_with_index do |row, row_index| %>
+      <% row.each_with_index do |cell, column_index| %>
         
-        <% # Verificação robusta: se estiver vazio e o jogo não acabou, mostra o link %>
         <% if cell.to_s.strip.empty? && !["win", "draw"].include?(@result) %>
-          <a href="/play?row=<%= r_idx %>&col=<%= c_idx %>" class="cell empty-cell"></a>
+          <a href="/play?row=<%= row_index %>&col=<%= column_index %>" class="cell empty-cell"></a>
         <% else %>
           <div class="cell <%= cell == 'X' ? 'cell-x' : 'cell-o' %>">
             <%= cell.to_s.strip %>
@@ -74,7 +73,6 @@
 
   .winner h2 { color: #f2ebd3; text-shadow: 0 0 10px rgba(242, 235, 211, 0.5); }
 
-  /* O Tabuleiro */
   .board {
     background-color: var(--line-color);
     display: grid;
@@ -86,7 +84,6 @@
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
   }
 
-  /* As Casas */
   .cell {
     background-color: var(--board-teal);
     width: 100px;
@@ -101,7 +98,6 @@
     border: none;
   }
 
-  /* O Link de Clique (Invisível mas funcional) */
   .empty-cell {
     display: block;
     cursor: pointer;
@@ -114,7 +110,6 @@
   .cell-x { color: var(--x-color); }
   .cell-o { color: var(--o-color); }
 
-  /* Botão de Reset */
   .actions { margin-top: 20px; }
 
   .restart-btn {
