@@ -46,7 +46,7 @@ A classic Tic Tac Toe web application built with **Ruby** and the **Sinatra** mi
 ```
 
 ### 👣 Steps
-1. **Clone the repository:**
+1. **Clone the repository**
 2. **Install dependencies using bundle install**
 3. **Start the server: ruby app.rb**
 4. **Play the game: Open your browser and navigate to http://localhost:4567**
